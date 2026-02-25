@@ -1,0 +1,11 @@
+Here are the exact spots to swap in your photos:
+
+Hero photo placeholder: look for the section labeled /* Mom's main photo placeholder */ inside src/App.tsx. Replace the placeholder <div className="...">Mom’s special photo</div> with an <img src="your-photo.jpg" alt="Mumma" />.
+
+Self Love (only Maa’s pics): find the “Self Love” grid section. Each card has /* Self Love photo placeholder */. Replace the placeholder <div>Mom’s solo photo</div> with your <img> tags (e.g., <img src="/images/mom-solo-1.jpg" alt="Mumma smiling" />), or swap the src in an existing img tag if present.
+
+Family (pics together): find the “Family” grid section. Each card has /* Family photo placeholder */. Replace the placeholder <div>Us together</div> with your <img src="/images/family-1.jpg" alt="Mumma and me" />, etc.
+
+Optional: any other small circular bubbles or accent placeholders are similarly marked; replace their inner div with your img tag or set backgroundImage via Tailwind inline style.
+
+Add your images to public/ (e.g., public/images/...) and reference them with /images/your-file.jpg in the src attributes.
